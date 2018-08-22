@@ -1370,7 +1370,7 @@
   - [18.3](#naming--PascalCase) Use PascalCase only when naming constructors or classes. eslint: [`new-cap`](https://eslint.org/docs/rules/new-cap.html)
 
     ```javascript
-    // bad
+    // warn
     function user(options) {
       this.name = options.name;
     }
