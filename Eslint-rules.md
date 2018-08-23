@@ -1367,7 +1367,7 @@
     ```
 
   <a name="naming--PascalCase"></a><a name="18.3"></a>
-  - [18.3](#naming--PascalCase) Use PascalCase only when naming constructors or classes. eslint: [`new-cap`](https://eslint.org/docs/rules/new-cap.html)
+  - [18.3](#naming--PascalCase) Use PascalCase only when naming constructors or classes. eslint: [`new-cap`](https://eslint.org/docs/rules/new-cap.html) ![rule warn](https://img.shields.io/badge/rule-warn-yellow.svg)
 
     ```javascript
     // warn
